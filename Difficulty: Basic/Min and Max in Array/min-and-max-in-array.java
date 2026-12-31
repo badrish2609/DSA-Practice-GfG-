@@ -1,19 +1,18 @@
 class Solution {
     public ArrayList<Integer> getMinMax(int[] arr) {
-        int lg = arr[0];
-        int sm = arr[0];
-        int n = arr.length;
-        for (int i = 0; i< n ; i++) {
-            if (arr[i] > lg) {
-                lg = arr[i];
-            } else if (arr[i] < sm) {
-                sm = arr[i];
+    int n = arr.length;
+        int min = arr[0]; int max = arr[0];
+        for (int i = 0; i < n; i++) {
+            if (arr[i] > max) {
+                max = arr[i];
             }
-        } ArrayList <Integer> ans = new ArrayList<>();
-        ans.add(sm);
-        ans.add(lg);
-        
-        return ans;
+            
+            if (arr[i] < min) {
+                min = arr[i];
+            }
+        } return new ArrayList<>(Arrays.asList(min, max));
+
+    
         
     }
 }
